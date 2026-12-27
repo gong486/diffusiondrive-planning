@@ -1,0 +1,52 @@
+{
+  "seed": 20261102,
+  "epochs": 3,
+  "steps_per_epoch": 323,
+  "total_steps": 969,
+  "batch_size": 1,
+  "learning_rate": 1e-05,
+  "weight_decay": 0.001,
+  "gradient_clip": 25.0,
+  "amp": "torch_float16",
+  "initialization": "official DiffusionDrive nuScenes stage2 checkpoint",
+  "trainable_module": "head.motion_plan_head (fixed anchors excluded)",
+  "frozen_modules": [
+    "img_backbone",
+    "img_neck",
+    "depth_branch",
+    "head.det_head",
+    "head.map_head"
+  ],
+  "trainable_parameters": 16366013,
+  "total_parameters": 92043562,
+  "train_frames": 323,
+  "augmentation": {
+    "resize_lim": [
+      0.44,
+      0.44
+    ],
+    "final_dim": [
+      256,
+      704
+    ],
+    "bot_pct_lim": [
+      0.0,
+      0.0
+    ],
+    "rot_lim": [
+      0.0,
+      0.0
+    ],
+    "H": 900,
+    "W": 1600,
+    "rand_flip": false,
+    "rot3d_range": [
+      0.0,
+      0.0
+    ]
+  },
+  "temporal_order": "timestamp order; history cleared at each epoch and scene boundary",
+  "checkpoint_source_sha256": "632eb413f24548373f083ef99144467e03aef1d56bf618e90154887d8871f203",
+  "warmup_steps": 20,
+  "minimum_lr_ratio": 0.1
+}

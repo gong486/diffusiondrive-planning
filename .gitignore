@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+.env
+outputs/
+*.pkl
+*.pth
+*.pt
+*.jsonl
+*.log
+*.so
+.idea/
+.vscode/

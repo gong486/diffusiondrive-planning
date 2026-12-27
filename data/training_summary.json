@@ -1,0 +1,8 @@
+{
+  "completed_steps": 969,
+  "optimizer_updates": 969,
+  "elapsed_seconds": 904.8204581779999,
+  "gpu_peak_MiB": 1405.28564453125,
+  "first_parameter_max_change": 0.0011819005012512207,
+  "checkpoint": "finetuned_model.pth"
+}
